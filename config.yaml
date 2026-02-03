@@ -1,0 +1,27 @@
+weights:
+  gold:
+    hawkish: -2
+    rate hike: -2
+    strong dollar: -1
+    conflict: 2
+    cuts: 2
+    inflation: 1
+  ev:
+    subsidy cut: -2
+    tariff: -2
+    stimulus: 2
+    policy support: 2
+
+# Add Chinese keywords too (example)
+zh_weights:
+  gold:
+    加息: -2
+    美元走强: -1
+    地缘冲突: 2
+    降息: 2
+    通胀: 1
+  ev:
+    补贴退坡: -2
+    关税: -2
+    刺激: 2
+    政策支持: 2
